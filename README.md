@@ -65,6 +65,14 @@ Convolutional autoencoder for unsupervised image reconstruction on Fashion-MNIST
 
 **Key concepts:** ConvTranspose2d, latent space (dim=128), MSE reconstruction loss, BatchNorm
 
+**Original vs Reconstructed:**
+
+<img src="04_autoencoder/original_images.png" width="48%"/> <img src="04_autoencoder/reconstructed_images.png" width="48%"/>
+
+**Training & Test Loss Curves:**
+
+<img src="04_autoencoder/training_loss_curve.png" width="48%"/> <img src="04_autoencoder/test_loss_curve.png" width="48%"/>
+
 ---
 
 ### 05 Image Classification — NPU Deployment (JaneCNN)
